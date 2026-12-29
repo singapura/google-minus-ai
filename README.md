@@ -1,6 +1,6 @@
 # Google Minus AI
 
-Chrome extension that adds ` -ai` to every Google search.
+Chrome extension that gives you Google search without AI Overviews or AI Mode.
 
 ## Install
 
@@ -10,10 +10,11 @@ Chrome extension that adds ` -ai` to every Google search.
 
 ## Behavior
 
-- Works from the address bar and from Google's own search box.
-- Skips searches that already contain `-ai`, and Google's AI Mode tab (`udm=50`).
+- Opens ordinary searches in Google's Web results (`udm=14`), which have no AI Overview.
+- Redirects AI Mode addresses (`udm=50` and `google.com/ai`) to the same Web results.
+- Leaves your search words and the Images, News, Videos, and other tabs unchanged.
 - Click the toolbar icon to switch it off or on.
 - Collects and stores no data. Chrome rewrites the address using `rules.json`.
 
-`-ai` excludes results that contain the word "AI". Switch the extension off when searching for AI topics.
+Web results also omit most rich cards, such as maps and weather. Switch the extension off to get them back.
 To cover another Google country domain, add it to `host_permissions` in `manifest.json`.

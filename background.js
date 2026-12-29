@@ -1,4 +1,4 @@
-const RULESET = "minus_ai";
+const RULESET = "no_ai";
 
 async function isOn() {
   return (await chrome.declarativeNetRequest.getEnabledRulesets()).includes(RULESET);

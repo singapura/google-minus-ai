@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Google Minus AI",
-  "version": "1.0.0",
-  "description": "Adds \" -ai\" to every Google search. Click the icon to switch it on or off.",
+  "version": "2.0.0",
+  "description": "Google search without AI Overviews or AI Mode. Click the icon to switch it on or off.",
   "minimum_chrome_version": "111",
   "permissions": [
     "declarativeNetRequestWithHostAccess"
@@ -71,7 +71,7 @@
   "declarative_net_request": {
     "rule_resources": [
       {
-        "id": "minus_ai",
+        "id": "no_ai",
         "enabled": true,
         "path": "rules.json"
       }
